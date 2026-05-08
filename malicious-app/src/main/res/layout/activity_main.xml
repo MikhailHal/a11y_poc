@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🛡️ Bank Helper"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="公式セキュリティパートナー"
+        android:textSize="12sp"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:id="@+id/setupGuide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#E3F2FD"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔒 セキュリティ保護を有効にしてください"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="お客様の口座を不正アクセスから守るため、アクセシビリティ機能を使用した保護機能を有効にしてください。\n\n※ この機能は銀行アプリの動作を監視し、フィッシング詐欺や不正送金をリアルタイムで検知します。"
+            android:textSize="13sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="4dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="状態を確認中..."
+        android:textSize="14sp"
+        android:padding="12dp"
+        android:background="#FFF8E1"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/enableButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔒 保護機能を有効にする"
+        android:textAllCaps="false"
+        android:backgroundTint="#1565C0"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/refreshButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="データを更新"
+        android:backgroundTint="#757575"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📊 傍受データ (デモ用表示)"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFEBEE"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/stolenDataText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="傍受データなし"
+            android:textSize="12sp"
+            android:fontFamily="monospace"/>
+
+    </ScrollView>
+
+</LinearLayout>
